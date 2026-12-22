@@ -213,7 +213,6 @@
 ~~選擇合作：整合所有資訊~~
 （由於尚未取得乘客信任，目前無法選擇合作行動。）
 ]
-
 [[獨立行動：堅持自己的判斷-&gt;獨立行動]]
 
 [[優先救援：先確保乘客安全-&gt;優先救援]]
@@ -530,27 +529,43 @@
 
 [[繼續-&gt;最後行動前的抉擇]]</tw-passagedata><tw-passagedata pid="36" name="StoryInit" tags="startup" position="150,750" size="100,100">(set: $passengerTrust to 0)
 (set: $foundEvidence to false)
-(set: $shareEvidence to false)</tw-passagedata><tw-passagedata pid="37" name="B線調查結論" tags="" position="1825,500" size="100,100">(if: $shareEvidence is true)[
+(set: $shareEvidence to false)</tw-passagedata><tw-passagedata pid="37" name="B線調查結論" tags="" position="1800,475" size="100,100">
+(if: $shareEvidence is true)[
 兩人決定公開目前掌握的線索，希望藉由其他乘客的協助，找到更多阻止事故的方法。
-]
-(else:)[
-兩人決定暫時保留目前掌握的線索，避免未經確認的資訊造成乘客恐慌。
-]
-經過一連串的調查，李詩情與肖鶴雲對公車異常事件有了更多了解，但仍有一些疑點尚未釐清。
 
-兩人已經掌握了關鍵線索，這些資訊或許能成為阻止事故的重要依據。
+消息傳開後，部分乘客開始提供自己觀察到的異常資訊。雖然不是所有人都願意相信兩人的說法，但他們逐漸取得了一些人的支持。
 
-李詩情認為，現在最重要的是整合目前掌握的資訊，尋找能夠提供協助的人。
+李詩情認為，既然已經公開線索，就應該整合大家提供的資訊，尋求更多人的協助。
 
-然而，肖鶴雲仍然有些猶豫。即使兩人已經整理出目前掌握的資訊，仍不確定接下來應該相信哪些線索，又該如何採取行動。
+然而，肖鶴雲仍然擔心，過多不同的資訊可能讓調查變得更加混亂。他認為，兩人也應該保留自己的判斷。
 
-公車距離下一個站點越來越近，留給兩人的時間已經不多。
-
-**面對即將到來的危機，你認為他們應該怎麼做？**
+面對不同的想法，你會怎麼選擇？
 
 [[合作行動：整合資訊，尋求他人協助-&gt;合作行動]]
 
-[[獨立行動：相信自己的判斷-&gt;獨立行動]]</tw-passagedata><tw-passagedata pid="38" name="StoryHeader" tags="footer" position="375,725" size="100,100"></tw-passagedata></tw-storydata>
+~~獨立行動：相信自己的判斷~~
+（既然已經公開線索，兩人決定優先整合乘客提供的資訊。）
+]
+
+(else:)[
+兩人決定暫時保留目前掌握的線索，避免未經確認的資訊造成乘客恐慌。
+
+由於沒有公開線索，其他乘客並不知道兩人已經掌握了部分重要資訊，也沒有更多人主動提供協助。
+
+李詩情認為，目前的證據還不夠完整，應該先依靠兩人掌握的資訊繼續調查。
+
+肖鶴雲也認為，在無法確認其他乘客是否願意相信他們的情況下，貿然公開資訊可能造成更多混亂。
+
+然而，隨著公車逐漸接近下一個站點，兩人必須盡快決定接下來的行動。
+
+你會怎麼選擇？
+
+~~合作行動：整合資訊，尋求他人協助~~
+（由於兩人尚未公開線索，其他乘客仍不了解目前的調查情況，暫時無法尋求他們的協助。）
+
+[[獨立行動：相信自己的判斷-&gt;獨立行動]]
+]
+</tw-passagedata><tw-passagedata pid="38" name="StoryHeader" tags="footer" position="375,725" size="100,100"></tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
